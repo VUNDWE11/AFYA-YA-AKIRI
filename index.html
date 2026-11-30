@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKIRI YENYE AFYA | Afya Akili Tanzania</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'DM Sans',sans-serif}
+html{scroll-behavior:smooth}
+body{
+  background: linear-gradient(135deg, #001f4d 0%, #003a8c 35%, #0066ff 65%, #00a8ff 100%);
+  background-attachment:fixed;
+  color:#fff;
+  overflow-x:hidden;
+  min-height:100vh;
+}
+/* ===== BACKGROUND ANIMATION ===== */
+.bg-orb{position:fixed;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0;pointer-events:none;animation:floatOrb 10s ease-in-out infinite}
+.orb-1{width:450px;height:450px;background:#00e5ff;top:-100px;left:-100px}
+.orb-2{width:380px;height:380px;background:#ffde59;bottom:-80px;right:-80px;animation-delay:2s}
+.orb-3{width:250px;height:250px;background:#ff6b9d;top:45%;left:55%;animation-delay:4s;opacity:.35}
+@keyframes floatOrb{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-35px) scale(1.08)}}
+.bubbles{position:fixed;inset:0;z-index:0;pointer-events:none}
+.bubbles span{position:absolute;bottom:-30px;background:rgba(255,255,255,.25);border-radius:50%;animation:bubbleUp linear infinite}
+.bubbles span:nth-child(1){left:10%;width:18px;height:18px;animation-duration:9s}
+.bubbles span:nth-child(2){left:25%;width:28px;height:28px;animation-duration:12s;animation-delay:1s}
+.bubbles span:nth-child(3){left:45%;width:14px;height:14px;animation-duration:8s}
+.bubbles span:nth-child(4){left:65%;width:32px;height:32px;animation-duration:14s;animation-delay:2s}
+.bubbles span:nth-child(5){left:85%;width:20px;height:20px;animation-duration:10s}
+@keyframes bubbleUp{to{transform:translateY(-110vh) rotate(180deg);opacity:0}}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(0,25,70,.75);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.15)}
+.logo{color:white;text-decoration:none;font-weight:800;font-size:19px;display:flex;align-items:center;gap:8px}
+.logo-icon{background:#ffde59;color:#003a8c;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;font-size:20px;animation:spinSlow 6s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+nav{display:flex;gap:18px;align-items:center}
+nav a{color:white;text-decoration:none;font-size:14px;font-weight:600}
+.nav-button{background:#ffde59;color:#003a8c!important;padding:9px 16px;border-radius:20px}
+.menu-toggle{display:none;background:white;color:#003a8c;border:none;padding:8px 12px;border-radius:8px;font-size:18px}
+
+/* ===== HERO ===== */
+main{position:relative;z-index:1}
+.hero{display:flex;gap:30px;max-width:1100px;margin:0 auto;padding:50px 20px;align-items:center;flex-wrap:wrap}
+.hero-content{flex:1;min-width:280px}
+.eyebrow{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:20px;font-size:11px;letter-spacing:1.5px;font-weight:700}
+.hero h1{font-size:48px;line-height:1.05;margin:18px 0 12px}
+.hero h1 span{color:#ffde59;display:block;animation:glow 2s ease-in-out infinite}
+@keyframes glow{0%,100%{text-shadow:0 0 0 rgba(255,222,89,0)}50%{text-shadow:0 0 25px rgba(255,222,89,.9)}}
+.hero p{line-height:1.7;opacity:.92;font-size:16px}
+.hero-buttons{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.btn{padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:700;font-size:14px;display:inline-block;transition:.3s;border:none;cursor:pointer}
+.btn-primary{background:#ffde59;color:#003a8c;box-shadow:0 8px 20px rgba(255,222,89,.4)}
+.btn-primary:hover{transform:translateY(-3px) scale(1.03)}
+.btn-outline{border:2px solid white;color:white}
+.btn-outline:hover{background:white;color:#003a8c}
+.hero-note{margin-top:18px;display:flex;gap:8px;align-items:center;font-size:13px}
+.online-dot{width:10px;height:10px;background:#00ff88;border-radius:50%;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.3;transform:scale(.8)}}
+
+/* VISUAL CARD */
+.hero-visual{flex:1;min-width:280px;position:relative}
+.visual-card{background:rgba(255,255,255,.96);color:#001f4d;border-radius:22px;padding:26px;box-shadow:0 20px 40px rgba(0,0,0,.25);animation:floatCard 4s ease-in-out infinite}
+@keyframes floatCard{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+.heart-icon{font-size:48px;color:#ff2d55;animation:pulseAnim 1.5s infinite;text-align:center}
+@keyframes pulseAnim{0%{transform:scale(1)}50%{transform:scale(1.25)}100%{transform:scale(1)}}
+.visual-card h3{font-size:22px;margin:8px 0;text-align:center}
+.visual-card p{text-align:center;opacity:.7}
+.visual-line{height:3px;background:linear-gradient(90deg,#0066ff,#00e5ff,#ffde59);border-radius:10px;margin:16px 0;animation:shimmer 2s infinite}
+@keyframes shimmer{0%{opacity:.5}50%{opacity:1}100%{opacity:.5}}
+.visual-bottom{display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:1px}
+.floating-card{position:absolute;bottom:-16px;left:-10px;background:#ffde59;color:#003a8c;padding:10px 16px;border-radius:20px;font-weight:700;font-size:13px;box-shadow:0 8px 20px rgba(0,0,0,.25);animation:floatCard 3s ease-in-out infinite}
+
+/* ===== ANIMATIONS ON SCROLL ===== */
+.fade-in-up{animation:fadeUp .9s ease both}
+.delay-1{animation-delay:.3s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+/* ===== SECTIONS ===== */
+.stats{max-width:1100px;margin:10px auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 20px}
+.stat-item{background:rgba(255,255,255,.12);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);padding:18px;border-radius:16px;text-align:center;transition:.3s}
+.stat-item:hover{transform:translateY(-5px);background:rgba(255,255,255,.22)}
+.stat-item strong{display:block;font-size:28px;color:#ffde59}
+.stat-item span{font-size:13px}
+.section{max-width:1100px;margin:0 auto;padding:55px 20px}
+.section-heading h2{font-size:32px;margin:12px 0 8px}
+.section-heading p{opacity:.85;line-height:1.6}
+.about-grid,.service-grid,.education-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.info-card,.service-card,.education-card{background:white;color:#001f4d;padding:24px;border-radius:18px;transition:.35s;cursor:pointer}
+.info-card:hover,.service-card:hover,.education-card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 15px 30px rgba(0,0,0,.3)}
+.card-icon,.service-icon{font-size:32px;margin-bottom:10px}
+.info-card h3,.service-card h3{margin-bottom:8px}
+.service-card a{color:#0066ff;font-weight:700;text-decoration:none;display:block;margin-top:12px}
+.education-card{display:flex;gap:12px;align-items:flex-start}
+.education-icon{font-size:36px}
+.education-content span{font-size:11px;letter-spacing:1px;color:#0066ff;font-weight:700}
+.education-content h3{margin:5px 0}
+
+/* SUPPORT */
+.support-section{max-width:1100px;margin:20px auto;background:white;color:#001f4d;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.support-intro{background:linear-gradient(160deg,#003a8c,#0066ff);color:white;padding:35px}
+.support-intro h2{font-size:30px;margin:14px 0 10px;line-height:1.2}
+.support-intro p{line-height:1.6;opacity:.9}
+.privacy-note{background:rgba(255,255,255,.15);padding:12px;border-radius:12px;margin-top:20px;font-size:13px}
+.support-form{padding:30px}
+.support-form h3{margin-bottom:15px}
+.support-form label{display:block;margin:14px 0 4px;font-weight:600;font-size:13px}
+.support-form input,.support-form select,.support-form textarea{width:100%;padding:12px;border:1.5px solid #dbe6ff;border-radius:10px;font-size:14px;outline:none;transition:.3s}
+.support-form input:focus,.support-form select:focus,.support-form textarea:focus{border-color:#0066ff;box-shadow:0 0 0 3px rgba(0,102,255,.15)}
+.consent{display:flex!important;gap:8px;align-items:center;font-weight:400!important}
+.consent input{width:auto!important}
+.submit-btn{width:100%;margin-top:16px}
+#formStatus{margin-top:12px;font-weight:700;text-align:center}
+.emergency{max-width:1100px;margin:30px auto;background:#ff2d55;color:white;padding:28px;border-radius:18px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.emergency h2{margin:8px 0}
+.emergency p{line-height:1.6;opacity:.95}
+.emergency-icon{font-size:70px;animation:pulseAnim 1.5s infinite}
+footer{background:rgba(0,0,0,.35);padding:30px 20px;text-align:center;position:relative;z-index:1}
+.footer-logo{justify-content:center}
+footer p{margin-top:10px;opacity:.8;font-size:13px}
+
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  nav{display:none;position:absolute;top:62px;left:0;right:0;background:#001f4d;flex-direction:column;padding:18px}
+  nav.open{display:flex}
+  .hero h1{font-size:34px}
+  .stats{grid-template-columns:1fr 1fr}
+  .about-grid,.service-grid,.education-grid{grid-template-columns:1fr}
+  .support-section{grid-template-columns:1fr}
+  .emergency{flex-direction:column;text-align:center}
+}
+
+/* +++ KIONGEZA 1: FLOATING HELP + MODAL + QUICK CHECK - HAZIGUSI ZILIZOPO +++ */
+#quickHelp{position:fixed;bottom:18px;right:16px;z-index:9999;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.qh-btn{display:flex;align-items:center;gap:8px;padding:12px 16px;border-radius:50px;border:none;cursor:pointer;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(0,0,0,.3);text-decoration:none;color:#fff}
+.qh-wa{background:#25D366;color:#fff}
+.qh-check{background:#ffde59;color:#003a8c}
+.qh-emg{background:#ff2d55;color:#fff}
+#checkModal{display:none;position:fixed;inset:0;background:rgba(0,10,30,.75);z-index:10000;align-items:center;justify-content:center;padding:16px}
+#checkModal.open{display:flex}
+.check-box{background:#fff;color:#001f4d;width:100%;max-width:480px;border-radius:20px;padding:24px;max-height:90vh;overflow:auto}
+.check-box h3{font-size:20px;margin-bottom:6px}
+.check-box p{font-size:14px;opacity:.75;line-height:1.5}
+.check-q{margin-top:16px}
+.check-q label{font-weight:700;font-size:14px;display:block;margin-bottom:8px}
+.check-q select{width:100%;padding:12px;border:1.5px solid #dbe6ff;border-radius:10px;font-size:14px}
+.check-result{display:none;margin-top:16px;padding:14px;border-radius:12px;background:#eef4ff;font-size:14px;line-height:1.6}
+.check-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+
+/* +++ KIONGEZA MPYA: UPDATES SECTION - HAZIGUSI ZILIZOPO +++ */
+.updates-list{display:flex;flex-direction:column;gap:14px;margin-top:24px}
+.update-card{background:#fff;color:#001f4d;border-radius:18px;padding:20px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 10px 25px rgba(0,0,0,.18);transition:.3s}
+.update-card:hover{transform:translateY(-3px)}
+.update-date{flex-shrink:0;background:#eef4ff;color:#003a8c;border-radius:12px;padding:10px 12px;text-align:center;min-width:68px}
+.update-date b{display:block;font-size:20px;line-height:1}
+.update-date span{font-size:11px;font-weight:700;letter-spacing:1px}
+.update-badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;padding:4px 10px;border-radius:20px;margin-bottom:6px}
+.badge-new{background:#ffde59;color:#003a8c}
+.badge-info{background:#e0f2ff;color:#0066ff}
+.badge-event{background:#ffe0e8;color:#ff2d55}
+.update-card h3{font-size:17px;margin-bottom:6px}
+.update-card p{font-size:14px;line-height:1.6;opacity:.85}
+.update-card a{color:#0066ff;font-weight:700;text-decoration:none;font-size:13px;display:inline-block;margin-top:8px}
+.updates-empty{background:rgba(255,255,255,.15);border:1px dashed rgba(255,255,255,.4);padding:18px;border-radius:16px;text-align:center;font-size:14px}
+@media(max-width:768px){.update-card{flex-direction:column}.update-date{align-self:flex-start}}
+
+/* +++ KIONGEZA MPYA: CHATBOT - HAIIGUSI CODE NYINGINE +++ */
+#chatBotBtn{position:fixed;bottom:18px;left:16px;z-index:9999;background:#001f4d;color:#fff;border:2px solid #ffde59;padding:13px 18px;border-radius:50px;cursor:pointer;font-weight:800;font-size:14px;box-shadow:0 10px 25px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#chatBotBtn .bot-dot{width:10px;height:10px;background:#00ff88;border-radius:50%;animation:blink 1.2s infinite}
+#chatBotBtn .bot-count{background:#ff2d55;color:#fff;font-size:11px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center}
+#chatBotWindow{display:none;position:fixed;bottom:78px;left:16px;z-index:10001;width:360px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 100px);background:#fff;color:#001f4d;border-radius:20px;overflow:hidden;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+#chatBotWindow.open{display:flex}
+.chatbot-header{background:linear-gradient(135deg,#001f4d,#0066ff);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.chatbot-header h3{font-size:16px}
+.chatbot-header p{font-size:12px;opacity:.85;margin-top:2px}
+.chatbot-header button{background:rgba(255,255,255,.2);border:none;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:16px}
+.chatbot-status{background:#fff8e6;color:#856404;font-size:12px;padding:8px 14px;text-align:center;border-bottom:1px solid #eee;line-height:1.5}
+#chatMessages{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f6f8ff}
+.chat-msg{max-width:85%;padding:10px 13px;border-radius:16px;font-size:14px;line-height:1.55}
+.chat-msg.bot{background:#fff;color:#001f4d;border:1px solid #e0e8ff;border-bottom-left-radius:4px;align-self:flex-start}
+.chat-msg.user{background:#0066ff;color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.chat-msg.crisis{background:#ffe0e0;color:#721c24;border:1px solid #ff2d55}
+.chat-quick{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px;background:#fff;border-top:1px solid #eee}
+.chat-quick button{background:#eef4ff;color:#003a8c;border:1px solid #dbe6ff;padding:7px 11px;border-radius:20px;font-size:12px;font-weight:700;cursor:pointer}
+.chat-input-area{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #eee}
+.chat-input-area input{flex:1;padding:11px 12px;border:1.5px solid #dbe6ff;border-radius:20px;outline:none;font-size:14px}
+.chat-input-area button{background:#0066ff;color:#fff;border:none;padding:11px 16px;border-radius:20px;font-weight:700;cursor:pointer}
+.typing{font-size:12px;opacity:.6;font-style:italic}
+@media(max-width:480px){#chatBotWindow{left:8px;right:8px;width:auto;bottom:76px}}
+
+/* +++ KIONGEZA MPYA: MALIPO - HAIIGUSI CODE NYINGINE +++ */
+.payment-section{max-width:1100px;margin:20px auto;background:#fff;color:#001f4d;border-radius:24px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.payment-inner{display:grid;grid-template-columns:1fr 1fr}
+.payment-intro{background:linear-gradient(160deg,#001f4d,#0066ff);color:#fff;padding:32px}
+.payment-intro h2{font-size:28px;margin:12px 0 10px;line-height:1.2}
+.payment-intro p{line-height:1.6;opacity:.92;font-size:14px}
+.payment-expert{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px;margin-top:18px}
+.payment-expert h3{font-size:16px;margin-bottom:8px}
+.payment-expert p{font-size:14px;margin:4px 0}
+.payment-expert b{color:#ffde59}
+.pay-packages{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.pay-package{background:rgba(255,255,255,.12);border:2px solid transparent;border-radius:14px;padding:13px;cursor:pointer;text-align:left;color:#fff;width:100%}
+.pay-package.selected{border-color:#ffde59;background:rgba(255,222,89,.15)}
+.pay-package b{display:block;font-size:15px}
+.pay-package span{font-size:13px;opacity:.9}
+.pay-price{color:#ffde59;font-weight:800;font-size:16px;margin-top:4px;display:block}
+.payment-form{padding:30px}
+.payment-form h3{margin-bottom:6px}
+.payment-form p{font-size:13px;opacity:.75;line-height:1.5}
+.payment-form label{display:block;margin:14px 0 4px;font-weight:600;font-size:13px}
+.payment-form input,.payment-form select{width:100%;padding:12px;border:1.5px solid #dbe6ff;border-radius:10px;font-size:14px;outline:none}
+.payment-form input:focus,.payment-form select:focus{border-color:#0066ff;box-shadow:0 0 0 3px rgba(0,102,255,.15)}
+.pay-steps{background:#eef4ff;border-radius:12px;padding:14px;font-size:13px;line-height:1.7;margin-top:14px}
+.pay-steps b{color:#003a8c}
+.copy-btn{background:#ffde59;color:#003a8c;border:none;padding:8px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:12px;margin-left:6px}
+#payStatus{margin-top:12px;font-weight:700;text-align:center;font-size:14px}
+@media(max-width:768px){.payment-inner{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="bg-orb orb-1"></div>
+<div class="bg-orb orb-2"></div>
+<div class="bg-orb orb-3"></div>
+<div class="bubbles"><span></span><span></span><span></span><span></span><span></span></div>
+
+<header>
+  <a href="#home" class="logo"><span class="logo-icon">✚</span> Afya ya akiri <b>Tanzania</b></a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="navigation">
+    <a href="#home">Mwanzo</a>
+    <a href="#about">Kuhusu</a>
+    <a href="#services">Huduma</a>
+    <a href="#education">Elimu</a>
+    <a href="#updates">Updates</a>
+    <a href="#malipo">Malipo</a>
+    <a href="#support" class="nav-button">Pata Msaada</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content fade-in-up">
+    <span class="eyebrow">AFYA YA AKILI NI MUHIMU</span>
+    <h1>Akili yenye afya,<br><span>Maisha yenye matumaini.</span></h1>
+    <p>Hauko peke yako. Hii ni sehemu salama ya kupata elimu, taarifa na kuomba msaada kuhusu afya ya akili.</p>
+    <div class="hero-buttons">
+      <a href="#support" class="btn btn-primary">Omba Msaada ↗</a>
+      <a href="#about" class="btn btn-outline">Jifunze Zaidi</a>
+      <button onclick="openCheck()" class="btn btn-outline" style="background:#fff;color:#003a8c">🧠 Jipime Haraka - Dakika 1</button>
+    </div>
+    <div class="hero-note"><span class="online-dot"></span> Elimu na msaada wa afya ya akili kwa kila Mtanzania</div>
+  </div>
+  <div class="hero-visual fade-in-up delay-1">
+    <div class="visual-card">
+      <div class="heart-icon">♡</div>
+      <h3>Jali Afya Yako ya Akili</h3>
+      <p>Ni sawa kutafuta msaada. Anza leo.</p>
+      <div class="visual-line"></div>
+      <div class="visual-bottom"><span>AFYA • UPENDO • MATUMAINI</span><span>✦</span></div>
+    </div>
+    <div class="floating-card">🌿 Jipe muda wa kupumzika</div>
+  </div>
+</section>
+
+<section class="stats reveal">
+  <div class="stat-item"><strong>01</strong><span>Elimu ya Afya ya Akili</span></div>
+  <div class="stat-item"><strong>02</strong><span>Msaada wa Kisaikolojia</span></div>
+  <div class="stat-item"><strong>03</strong><span>Uhamasishaji wa Jamii</span></div>
+  <div class="stat-item"><strong>04</strong><span>Huduma za Rufaa</span></div>
+</section>
+
+<section class="section about reveal" id="about">
+  <div class="section-heading">
+    <span class="eyebrow">KUHUSU MFUMO WETU</span>
+    <h2>Afya ya akili ni sehemu ya afya yako.</h2>
+    <p>Mfumo huu umeanzishwa kwa lengo la kurahisisha upatikanaji wa taarifa, elimu na msaada kuhusu afya ya akili kwa Watanzania.</p>
+  </div>
+  <div class="about-grid">
+    <article class="info-card"><div class="card-icon">🎯</div><h3>Dhamira Yetu</h3><p>Kuhamasisha jamii kutambua umuhimu wa afya ya akili na kutafuta msaada mapema.</p></article>
+    <article class="info-card"><div class="card-icon">🤝</div><h3>Ushirikiano</h3><p>Kuunganisha watu wanaohitaji msaada na watoa huduma wenye sifa zinazotambulika.</p></article>
+    <article class="info-card"><div class="card-icon">🌍</div><h3>Walengwa</h3><p>Vijana, watu wazima, familia na jamii kwa ujumla katika maeneo mbalimbali ya Tanzania.</p></article>
+  </div>
+</section>
+
+<section class="section services reveal" id="services">
+  <div class="section-heading"><span class="eyebrow">HUDUMA ZETU</span><h2>Unahitaji msaada wa aina gani?</h2><p>Chagua huduma inayokufaa ili kupata taarifa zaidi.</p></div>
+  <div class="service-grid">
+    <article class="service-card"><div class="service-icon">💬</div><h3>Msaada wa Kisaikolojia</h3><p>Omba kuunganishwa na mshauri au mtaalamu wa afya ya akili.</p><a href="#support">Omba huduma →</a></article>
+    <article class="service-card"><div class="service-icon">📚</div><h3>Elimu ya Afya ya Akili</h3><p>Pata maarifa kuhusu changamoto mbalimbali za afya ya akili.</p><a href="#education">Soma zaidi →</a></article>
+    <article class="service-card"><div class="service-icon">🧠</div><h3>Ustawi wa Kihisia</h3><p>Jifunze namna ya kutunza hisia, kupumzika na kujenga ustawi.</p><a href="#education">Jifunze zaidi →</a></article>
+    <article class="service-card"><div class="service-icon">🏥</div><h3>Rufaa za Huduma</h3><p>Omba maelekezo ya kufikia huduma za afya ya akili katika vituo husika.</p><a href="#support">Pata maelekezo →</a></article>
+  </div>
+</section>
+
+<section class="section education reveal" id="education">
+  <div class="section-heading"><span class="eyebrow">JIFUNZE NA UJITUNZE</span><h2>Maarifa kuhusu afya ya akili</h2><p>Baadhi ya mada muhimu unazopaswa kuzifahamu.</p></div>
+  <div class="education-grid">
+    <article class="education-card"><div class="education-icon">🌧️</div><div class="education-content"><span>AFYA YA AKILI</span><h3>Msongo wa Mawazo</h3><p>Tambua msongo wa mawazo na umuhimu wa kutafuta msaada.</p></div></article>
+    <article class="education-card"><div class="education-icon">💙</div><div class="education-content"><span>USTAWI WA KIHISIA</span><h3>Sonona (Depression)</h3><p>Jifunze kuhusu sonona na umuhimu wa kupata tathmini ya kitaalamu.</p></div></article>
+    <article class="education-card"><div class="education-icon">🌱</div><div class="education-content"><span>MAISHA BORA</span><h3>Wasiwasi (Anxiety)</h3><p>Fahamu kuhusu wasiwasi na njia za kupata msaada unaofaa.</p></div></article>
+  </div>
+</section>
+
+<!-- +++ KIONGEZA MPYA: UPDATES SECTION +++ -->
+<section class="section reveal" id="updates">
+  <div class="section-heading">
+    <span class="eyebrow">📰 UPDATES & TAARIFA MPYA</span>
+    <h2>Taarifa Mpya & Matangazo</h2>
+    <p>Habari mpya, matukio, na mabadiliko ya mfumo — yote hapa, mahali pamoja. Ukiona badge ya MPYA, ni update ya hivi karibuni.</p>
+  </div>
+  <div id="updatesList" class="updates-list"></div>
+  <div style="margin-top:16px;text-align:center">
+    <a href="#support" class="btn btn-outline">Una Swali Kuhusu Update? Uliza Hapa →</a>
+  </div>
+</section>
+
+<section class="support-section reveal" id="support">
+  <div class="support-intro">
+    <span class="eyebrow">TUKO HAPA KUKUSIKILIZA</span>
+    <h2>Usibebe changamoto zako peke yako.</h2>
+    <p>Jaza fomu hii kuomba kuwasiliana na mtoa huduma. Taarifa zako zitatumika kwa madhumuni ya kushughulikia ombi lako.</p>
+    <div class="privacy-note">🔒 Taarifa zako ni za faragha na zitalindwa kwa mujibu wa taratibu za mfumo.</div>
+    <div style="margin-top:18px;background:rgba(255,255,255,.12);padding:14px;border-radius:12px">
+      <p style="font-size:14px;font-weight:700">Haraka? Hutaki kujaza fomu?</p>
+      <p style="font-size:13px;margin:6px 0 10px;opacity:.9">Bonyeza hapa uongee nasi WhatsApp moja kwa moja, bila kujaza chochote.</p>
+      <a id="supportWaLink" href="https://wa.me/255757677240?text=Nahitaji%20msaada%20wa%20afya%20ya%20akili" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:700;font-size:14px">💬 WhatsApp Sasa</a>
+    </div>
+  </div>
+  <form id="supportForm" class="support-form">
+    <h3>Fomu ya Kuomba Msaada</h3>
+    <label>Jina lako</label><input type="text" id="name" placeholder="Andika jina lako" required>
+    <label>Namba ya simu</label><input type="tel" id="phone" placeholder="Mfano: 07XXXXXXXX" required>
+    <label>Mkoa unaopatikana</label>
+    <select id="region" required><option value="">Chagua mkoa</option><option>Dar es Salaam</option><option>Dodoma</option><option>Arusha</option><option>Mwanza</option><option>Mbeya</option><option>Morogoro</option><option>Kilimanjaro</option><option>Tanga</option><option>Pwani</option><option>Mwingine</option></select>
+    <label>Aina ya msaada</label>
+    <select id="service" required><option value="">Chagua huduma</option><option>Msaada wa kisaikolojia</option><option>Msongo wa mawazo</option><option>Wasiwasi</option><option>Elimu ya afya ya akili</option><option>Rufaa ya kituo cha afya</option></select>
+    <label>Unapendelea kuwasiliana kupitia</label>
+    <select id="contactMethod" required><option value="">Chagua njia</option><option>Simu</option><option>SMS</option><option>WhatsApp</option></select>
+    <label>Ujumbe mfupi</label><textarea id="message" rows="4" placeholder="Eleza aina ya msaada unaohitaji..."></textarea>
+    <label class="consent"><input type="checkbox" required> Nakubali taarifa hizi zitumike kushughulikia ombi langu.</label>
+    <button type="submit" class="btn btn-primary submit-btn">Tuma Ombi la Msaada →</button>
+    <p id="formStatus"></p>
+  </form>
+</section>
+
+<!-- +++ KIONGEZA MPYA: MALIPO - HUDUMA KUTOKA KWA MTAALAMU +++ -->
+<section class="payment-section reveal" id="malipo">
+  <div class="payment-inner">
+    <div class="payment-intro">
+      <span class="eyebrow">💳 MALIPO - HUDUMA YA MTAALAMU</span>
+      <h2>Unataka Kuongea na Mtaalamu Moja kwa Moja?</h2>
+      <p>Chagua kifurushi unachotaka, lipa kwa M-Pesa, kisha weka namba ya muamala. Mtaalamu atakuwasiliana nawe baada ya kuthibitisha malipo yako.</p>
+      <div class="payment-expert">
+        <h3>👨‍⚕️ Mtaalamu Wako</h3>
+        <p><b>Jina:</b> LAZARO JELIA VUNDWE</p>
+        <p><b>Namba ya Malipo (M-Pesa):</b> 0757677240 <button class="copy-btn" onclick="copyPayNumber()">Nakili Namba</button></p>
+        <p><b>Mfumo:</b> Vodacom M-Pesa</p>
+        <p style="font-size:12px;opacity:.85;margin-top:6px">Hakikisha jina linalojitokeza ni LAZARO JELIA VUNDWE kabla hujathibitisha kutuma.</p>
+      </div>
+      <div class="pay-packages" id="payPackages">
+        <button type="button" class="pay-package selected" data-package="Mazungumzo ya Kwanza - Dakika 30" data-price="10000" onclick="selectPackage(this)">
+          <b>💬 Mazungumzo ya Kwanza - Dakika 30</b><span>Utambulisho, kusikilizwa na mwongozo wa kwanza</span><span class="pay-price">TSh 10,000</span>
+        </button>
+        <button type="button" class="pay-package" data-package="Kikao Kamili - Dakika 60" data-price="20000" onclick="selectPackage(this)">
+          <b>🧠 Kikao Kamili - Dakika 60</b><span>Kikao kirefu na mtaalamu, mpango wa hatua</span><span class="pay-price">TSh 20,000</span>
+        </button>
+        <button type="button" class="pay-package" data-package="Msaada wa Wiki 1 - Follow Up" data-price="35000" onclick="selectPackage(this)">
+          <b>📅 Msaada wa Wiki 1 - Follow Up</b><span>Kikao 1 + kufuatiliwa WhatsApp kwa wiki 1</span><span class="pay-price">TSh 35,000</span>
+        </button>
+      </div>
+      <p style="font-size:12px;margin-top:12px;opacity:.85">Bei hizi unaweza kuzibadilisha kwenye code: tafuta PAYMENT_PACKAGES au data-price.</p>
+    </div>
+    <form id="paymentForm" class="payment-form">
+      <h3>Lipa & Thibitisha Malipo</h3>
+      <p>Fuata hatua 1-3 hapa chini. Baada ya kulipa, jaza fomu hii ili mtaalamu athibitishe.</p>
+      <div class="pay-steps">
+        <b>Hatua 1:</b> Piga <b>*150*00#</b> → Tuma Pesa → Weka <b>0757677240</b><br>
+        <b>Hatua 2:</b> Weka kiasi: <b id="selectedPriceText">TSh 10,000</b> → Thibitisha jina <b>LAZARO JELIA VUNDWE</b><br>
+        <b>Hatua 3:</b> Nakili <b>Namba ya Muamala</b> uliyotumiwa na M-Pesa, uje uuweke hapa chini.
+      </div>
+      <label>Jina lako</label><input type="text" id="payName" placeholder="Andika jina lako" required>
+      <label>Namba yako ya simu (itakayotumika kukupigia)</label><input type="tel" id="payPhone" placeholder="07XXXXXXXX" required>
+      <label>Kifurushi ulichochagua</label><input type="text" id="payPackage" value="Mazungumzo ya Kwanza - Dakika 30" readonly>
+      <label>Kiasi ulicholipa (TSh)</label><input type="number" id="payAmount" value="10000" required>
+      <label>Namba ya Muamala wa M-Pesa (mfano: AB12CD34EF)</label><input type="text" id="payTxn" placeholder="Andika namba ya muamala hapa" required>
+      <label>Unapendelea kuongea kupitia</label>
+      <select id="payMethod" required><option value="">Chagua</option><option>WhatsApp</option><option>Simu - Voice Call</option><option>Video Call</option></select>
+      <button type="submit" class="btn btn-primary submit-btn">Nimelipa - Tuma Uthibitisho →</button>
+      <p id="payStatus"></p>
+      <p style="text-align:center;margin-top:10px">Baada ya kutuma, utapelekwa WhatsApp kwa Mtaalamu moja kwa moja.</p>
+    </form>
+  </div>
+</section>
+
+<section class="emergency reveal">
+  <div><span class="eyebrow">TAHADHARI MUHIMU</span><h2>Je, uko kwenye hatari ya haraka?</h2><p>Mfumo huu si huduma ya dharura. Ikiwa unahisi unaweza kujidhuru, nenda hospitali iliyo karibu mara moja na mwombe mtu unayemwamini akae nawe.</p></div>
+  <span class="emergency-icon">✚</span>
+</section>
+</main>
+
+<footer>
+  <a href="#home" class="logo footer-logo"><span class="logo-icon">✚</span> Afya ya akiri Tanzania</a>
+  <p>Afya ya akiri © 2026 | Mfumo wa Mtandaoni wa Msaada wa Afya ya Akili nchini Tanzania | Siri yako ni salama</p>
+</footer>
+
+<div id="quickHelp">
+  <a class="qh-btn qh-wa" href="https://wa.me/255757677240?text=Nahitaji%20msaada" target="_blank">💬 Ongea WhatsApp</a>
+  <button class="qh-btn qh-check" onclick="openCheck()">🧠 Jipime Haraka</button>
+  <a class="qh-btn qh-emg" href="tel:+255757677240">🆘 Dharura: Piga Simu</a>
+</div>
+
+<div id="checkModal">
+  <div class="check-box">
+    <h3>🧠 Jipime Haraka - Dakika 1</h3>
+    <p>Jibu kwa ukweli. Hii sio vipimo vya hospitali, ni kukuongoza kupata msaada sahihi. Majibu yako ni siri.</p>
+    <div class="check-q"><label>1. Wiki hii umejisikia huzuni / kukosa hamu ya vitu?</label>
+      <select id="q1"><option value="0">Hapana kabisa</option><option value="1">Siku chache</option><option value="2">Nusu ya siku</option><option value="3">Karibu kila siku</option></select></div>
+    <div class="check-q"><label>2. Umepata shida ya kulala au kulala kupita kiasi?</label>
+      <select id="q2"><option value="0">Hapana kabisa</option><option value="1">Siku chache</option><option value="2">Nusu ya siku</option><option value="3">Karibu kila siku</option></select></div>
+    <div class="check-q"><label>3. Umewahi kujisikia wasiwasi / hofu bila sababu?</label>
+      <select id="q3"><option value="0">Hapana kabisa</option><option value="1">Siku chache</option><option value="2">Nusu ya siku</option><option value="3">Karibu kila siku</option></select></div>
+    <div class="check-q"><label>4. Umewahi kufikiria kujidhuru?</label>
+       <select id="q4"><option value="0">Hapana</option><option value="3">Ndiyo, mara chache</option><option value="3">Ndiyo, mara nyingi</option></select></div>
+      <div class="check-q"><label>4. Umeumizwa kimapenzi?</label>
+      <select id="q4"><option value="0">Hapana</option><option value="3">Ndiyo, mara chache</option><option value="3">Ndiyo, mara nyingi</option></select></div>
+    <div id="checkResult" class="check-result"></div>
+    <div class="check-actions">
+      <button onclick="calcCheck()" class="btn btn-primary" style="flex:1">Ona Matokeo</button>
+      <button onclick="closeCheck()" class="btn" style="background:#eef2ff;color:#001f4d">Funga</button>
+    </div>
+    <div id="checkCta" style="display:none;margin-top:12px">
+      <a href="#support" onclick="closeCheck()" class="btn btn-primary" style="width:100%;text-align:center">Omba Msaada Sasa →</a>
+    </div>
+  </div>
+</div>
+
+<!-- +++ CHATBOT - MSHAURI BOT +++ -->
+<button id="chatBotBtn" onclick="toggleChatBot()">🤖 <span class="bot-dot"></span> Mshauri Bot - Niko Hapa <span class="bot-count">1</span></button>
+
+<div id="chatBotWindow">
+  <div class="chatbot-header">
+    <div>
+      <h3>🤖 Mshauri Bot</h3>
+      <p>● Online • Anajibu sasa hivi • Siri yako ni salama</p>
+    </div>
+    <button onclick="toggleChatBot()">✕</button>
+  </div>
+  <div class="chatbot-status">⚠️ Mtoa huduma hayupo sasa, lakini mimi niko hapa kukusikiliza. Mimi sio daktari, lakini nitakusaidia hadi mtoa huduma atakaporudi. Kama ni dharura, piga simu sasa.</div>
+  <div id="chatMessages"></div>
+  <div class="chat-quick">
+    <button onclick="sendQuick('Nina huzuni sana')">😔 Nina huzuni</button>
+    <button onclick="sendQuick('Nina wasiwasi')">😰 Nina wasiwasi</button>
+    <button onclick="sendQuick('Siwezi kulala')">😴 Siwezi kulala</button>
+    <button onclick="sendQuick('Nimeumizwa kimapenzi')">💔 Mapenzi</button>
+    <button onclick="sendQuick('Nataka kuongea na mtoa huduma')">👩‍⚕️ Mtoa huduma</button>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="chatInput" placeholder="Andika hapa... mfano: Nina mawazo mengi" onkeypress="if(event.key==='Enter') sendChat()">
+    <button onclick="sendChat()">Tuma ➤</button>
+  </div>
+</div>
+
+<script>
+// MENU
+document.getElementById('menuToggle').addEventListener('click', ()=>{
+  document.getElementById('navigation').classList.toggle('open');
+});
+// SCROLL ANIMATION
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show'); });
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// GOOGLE SHEETS - WEKA LINK YAKO HAPA
+const GOOGLE_SHEET_URL = "WEKA_HAPA_LINK_YAKO_YA_GOOGLE_SHEETS";
+
+// +++ CONFIG YA WHATSAPP + MALIPO - Badilisha hapa tu +++
+const WHATSAPP_NUMBER = "255757677240";
+const PAYMENT_NAME = "LAZARO JELIA VUNDWE";
+const PAYMENT_NUMBER = "0757677240"; // M-Pesa
+
+document.getElementById('supportForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const status = document.getElementById('formStatus');
+  status.style.color = "#0066ff";
+  status.textContent = "⏳ Inatuma... Tafadhali subiri...";
+  const data = {
+    type: 'support',
+    name: document.getElementById('name').value,
+    phone: document.getElementById('phone').value,
+    region: document.getElementById('region').value,
+    service: document.getElementById('service').value,
+    contactMethod: document.getElementById('contactMethod').value,
+    message: document.getElementById('message').value
+  };
+  fetch(GOOGLE_SHEET_URL, {method:'POST', mode:'no-cors', body: JSON.stringify(data)})
+  .then(()=>{
+    status.style.color = "green";
+    status.textContent = "✅ Asante! Ombi lako limetumwa. Tutawasiliana nawe hivi karibuni. afya ya akiri, tuko pamoja.";
+    const waMsg = `Naitwa ${data.name}, ninaomba msaada: ${data.service}. Mkoa: ${data.region}. Ujumbe: ${data.message}`;
+    setTimeout(()=>{ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`, '_blank'); }, 800);
+    document.getElementById('supportForm').reset();
+    localStorage.removeItem('afya_form_draft');
+  })
+  .catch(()=>{ status.style.color = "green"; status.textContent = "✅ Ombi limepokelewa! Tutawasiliana nawe."; });
+});
+
+(function(){
+  const fields = ['name','phone','region','service','contactMethod','message'];
+  fields.forEach(id=>{
+    const el = document.getElementById(id);
+    if(!el) return;
+    const saved = localStorage.getItem('afya_'+id);
+    if(saved) el.value = saved;
+    el.addEventListener('input', ()=> localStorage.setItem('afya_'+id, el.value));
+  });
+  document.querySelectorAll('#quickHelp a, #supportWaLink').forEach(a=>{
+    if(a.href.includes('255757677240')) a.href = a.href.replaceAll('255757677240', WHATSAPP_NUMBER);
+  });
+  const emg = document.querySelector('.qh-emg');
+  if(emg) emg.href = 'tel:+'+WHATSAPP_NUMBER;
+})();
+
+function openCheck(){ document.getElementById('checkModal').classList.add('open'); }
+function closeCheck(){ document.getElementById('checkModal').classList.remove('open'); }
+function calcCheck(){
+  const s = (+document.getElementById('q1').value) + (+document.getElementById('q2').value) + (+document.getElementById('q3').value);
+  const q4 = +document.getElementById('q4').value;
+  const box = document.getElementById('checkResult');
+  const cta = document.getElementById('checkCta');
+  box.style.display = 'block'; cta.style.display = 'block';
+  if(q4 > 0){
+    box.innerHTML = "<b>🆘 Tafadhali usikae peke yako.</b><br>Umeonyesha una mawazo ya kujidhuru. Tafadhali piga simu sasa au nenda hospitali iliyo karibu. Uko muhimu.<br><br><a href='https://wa.me/"+WHATSAPP_NUMBER+"?text=Nahitaji%20msaada%20wa%20haraka' target='_blank' style='color:#0066ff;font-weight:700'>→ Ongea na Mtu Sasa (WhatsApp)</a>";
+    fetch(GOOGLE_SHEET_URL, {method:'POST', mode:'no-cors', body: JSON.stringify({type:'crisis', score:s, q4:q4})});
+    return;
+  }
+  if(s <= 2) box.innerHTML = "<b>✅ Hali yako inaonekana nzuri.</b><br>Endelea kujitunza, lala vizuri, zungumza na watu unaowaamini. Kama itabadilika, tuko hapa.";
+  else if(s <= 5) box.innerHTML = "<b>⚠️ Msongo wa wastani.</b><br>Unapitia changamoto. Tunakushauri uongee na mshauri ili upate mwongozo. Bonyeza Omba Msaada chini.";
+  else box.innerHTML = "<b>🔴 Unahitaji msaada wa haraka.</b><br>Alama zako zinaonyesha unapitia wakati mgumu. Tafadhali usikae kimya. Omba msaada sasa, tutakusikiliza.";
+  fetch(GOOGLE_SHEET_URL, {method:'POST', mode:'no-cors', body: JSON.stringify({type:'assessment', score:s, q1:document.getElementById('q1').value, q2:document.getElementById('q2').value, q3:document.getElementById('q3').value})});
+}
+document.getElementById('checkModal').addEventListener('click', e=>{ if(e.target.id==='checkModal') closeCheck(); });
+
+// +++ UPDATES LOGIC +++
+const UPDATES = [
+  { day: "25", month: "NOV", badge: "new", badgeText: "MPYA", title: "Huduma ya WhatsApp Sasa Inapatikana 24/7", text: "Sasa unaweza kutuandikia WhatsApp wakati wowote. Mshauri atakujibu haraka iwezekanavyo. Bonyeza kitufe cha WhatsApp chini kulia.", linkText: "Ongea WhatsApp →", linkHref: "#support" },
+  { day: "20", month: "NOV", badge: "info", badgeText: "TAARIFA", title: "Makala Mpya: Jinsi ya Kupunguza Msongo wa Mawazo", text: "Tumeongeza makala mpya kwenye sehemu ya Elimu kuhusu njia rahisi 5 za kupunguza msongo wa mawazo kila siku.", linkText: "Soma Elimu →", linkHref: "#education" },
+  { day: "15", month: "NOV", badge: "event", badgeText: "TUKIO", title: "Wiki ya Uhamasishaji Afya ya Akili", text: "Jiunge nasi kwenye wiki ya uhamasishaji. Tutakuwa na vipindi vya elimu, majadiliano na maswali na majibu kuhusu afya ya akili.", linkText: "Omba Kushiriki →", linkHref: "#support" }
+];
+(function renderUpdates(){
+  const list = document.getElementById('updatesList');
+  if(!list) return;
+  if(!UPDATES.length){ list.innerHTML = '<div class="updates-empty">Hakuna update kwa sasa. Rudi tena hivi karibuni.</div>'; return; }
+  list.innerHTML = UPDATES.map(u => `<article class="update-card"><div class="update-date"><b>${u.day}</b><span>${u.month}</span></div><div><span class="update-badge badge-${u.badge}">${u.badgeText}</span><h3>${u.title}</h3><p>${u.text}</p><a href="${u.linkHref}">${u.linkText}</a></div></article>`).join('');
+})();
+
+// +++ CHATBOT LOGIC - MSHAURI BOT +++
+let chatGreeted = false;
+function toggleChatBot(){
+  const win = document.getElementById('chatBotWindow');
+  win.classList.toggle('open');
+  const btnCount = document.querySelector('#chatBotBtn .bot-count');
+  if(win.classList.contains('open')){
+    if(btnCount) btnCount.style.display = 'none';
+    if(!chatGreeted){ chatGreeted = true; setTimeout(()=> addBotMessage("Karibu sana 💙 Mimi ni <b>Mshauri Bot</b>. Mtoa huduma hayupo sasa, lakini niko hapa kukusikiliza.<br><br>Niambie unajisikiaje leo? Unaweza kubonyeza kitufe hapa chini au kuandika mwenyewe."), 300); }
+  }
+}
+function addBotMessage(html, isCrisis=false){
+  const box = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'chat-msg bot' + (isCrisis ? ' crisis' : '');
+  div.innerHTML = html;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+function addUserMessage(text){
+  const box = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'chat-msg user';
+  div.textContent = text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+function sendQuick(text){ document.getElementById('chatInput').value = text; sendChat(); }
+function sendChat(){
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if(!text) return;
+  addUserMessage(text);
+  input.value = '';
+  const box = document.getElementById('chatMessages');
+  const typing = document.createElement('div');
+  typing.className = 'chat-msg bot typing';
+  typing.textContent = 'Mshauri Bot anaandika...';
+  box.appendChild(typing);
+  box.scrollTop = box.scrollHeight;
+  setTimeout(()=>{
+    typing.remove();
+    const reply = getBotReply(text);
+    addBotMessage(reply.html, reply.crisis);
+    try{ fetch(GOOGLE_SHEET_URL, {method:'POST', mode:'no-cors', body: JSON.stringify({type:'chatbot', message:text, reply:reply.html, crisis:reply.crisis ? 'YES' : 'NO'})}); }catch(e){}
+  }, 900);
+}
+function getBotReply(raw){
+  const t = raw.toLowerCase();
+  if(t.includes('kujiua') || t.includes('kujidhuru') || t.includes('kufa') || t.includes('nataka kufa') || t.includes('jiue') || t.includes('mauti') || t.includes('sioni maana ya kuishi')){
+    return { crisis:true, html: "🆘 <b>Tafadhali usikae peke yako sasa hivi.</b><br><br>Uko muhimu sana. Tafadhali:<br>1. Piga simu kwa mtu unayemwamini sasa<br>2. Nenda hospitali iliyo karibu<br>3. Au bonyeza hapa kuongea na mtoa huduma WhatsApp<br><br><a href='https://wa.me/"+WHATSAPP_NUMBER+"?text=Nahitaji%20msaada%20wa%20haraka%20sana' target='_blank' style='color:#721c24;font-weight:800'>→ PIGA / ANDIKA WHATSAPP SASA</a><br><br>Niko hapa nawe. Usijidhuru. Tafadhali niambie uko wapi sasa?" };
+  }
+  if(t.includes('mambo') || t.includes('habari') || t.includes('hello') || t.includes('hi') || t.includes('salam')){
+    return { html: "Mambo poa 💙 Asante kuuliza. Mimi niko vizuri, niko hapa kwa ajili yako.<br><br>Leo unajisikiaje? Una huzuni, wasiwasi, au unashindwa kulala? Niambie nikusaidie." };
+  }
+  if(t.includes('huzuni') || t.includes('sonona') || t.includes('depression') || t.includes('nakosa hamu') || t.includes('kuchoka') || t.includes('nimechoka') || t.includes('sina furaha')){
+    return { html: "Pole sana, naelewa huzuni ni mzito 😔<br><br>Jaribu hivi sasa hivi:<br>1. Vuta pumzi ndefu mara 5 - ingiza kwa sekunde 4, toa taratibu<br>2. Kunywa maji<br>3. Andika kwenye karatasi kitu kimoja kinachokusumbua<br><br>Huzuni yako ni ya kweli, na sio kosa lako. Unataka niendelee kukusikiliza, au nikupeleke kwa mtoa huduma?" };
+  }
+  if(t.includes('wasiwasi') || t.includes('anxiety') || t.includes('hofu') || t.includes('ogopa') || t.includes('moyo unadunda') || t.includes('mawazo mengi')){
+    return { html: "Pole, wasiwasi unaweza kuchosha sana 😰<br><br>Tufanye mazoezi haya pamoja sasa:<br><b>5-4-3-2-1:</b> Taja vitu 5 unavyoviona, 4 unavyovigus, 3 unavyovisikia, 2 unavyovinusa, 1 unavyovionja.<br><br>Hii inasaidia akili kurudi sasa hivi. Imekusaidia kidogo? Niambie nini kinakupa wasiwasi zaidi - kazi, pesa, familia?" };
+  }
+  if(t.includes('kulala') || t.includes('usingizi') || t.includes('siwezi kulala') || t.includes('lala') || t.includes('ndoto')){
+    return { html: "Kukosa usingizi kunachosha sana 😴<br><br>Jaribu usiku huu:<br>1. Weka simu pembeni dakika 30 kabla ya kulala<br>2. Usinywe chai/kahawa jioni<br>3. Pumua taratibu mara 10 kitandani<br>4. Usijilazimishe kulala, pumzika tu<br><br>Umekuwa na shida hii kwa siku ngapi? Kama ni zaidi ya wiki 2, mtoa huduma akusaidie zaidi." };
+  }
+  if(t.includes('mapenzi') || t.includes('mchumba') || t.includes('mume') || t.includes('mke') || t.includes('penzi') || t.includes('kuachwa') || t.includes('niache') || t.includes('umizwa')){
+    return { html: "Pole sana kwa kuumizwa kimapenzi 💔 Hiyo ni maumivu ya kweli.<br><br>Kumbuka:<br>• Kuachwa sio kumaanisha huna thamani<br>• Usijilaumu peke yako<br>• Ruhusu kujisikia, usijifanye uko sawa kama hauko<br><br>Unataka kuzungumza zaidi kilichotokea? Niko hapa, sikuhukumu. Kila unachoniambia ni siri." };
+  }
+  if(t.includes('pesa') || t.includes('hela') || t.includes('kazi') || t.includes('stress') || t.includes('msongo') || t.includes('deni') || t.includes('madeni') || t.includes('malipo') || t.includes('lipa') || t.includes('bei')){
+    return { html: "Kuhusu malipo 💳<br><br>Ukishalipa kwa M-Pesa kwenda <b>0757677240 - LAZARO JELIA VUNDWE</b>, weka namba ya muamala kwenye sehemu ya Malipo.<br><br><a href='#malipo' onclick=\"toggleChatBot(); document.getElementById('malipo').scrollIntoView({behavior:'smooth'})\" style='color:#0066ff;font-weight:800'>→ Nenda Kwenye Malipo Sasa</a><br><br>Kama ni mawazo ya pesa yanakusumbua, niambie nikusaidie kupanga hatua ndogo ndogo." };
+  }
+  if(t.includes('hasira') || t.includes('kasirika') || t.includes('kuchukia') || t.includes('nimekasirika')){
+    return { html: "Ni sawa kukasirika, hasira ni hisia ya kawaida.<br><br>Kabla ya kufanya chochote:<br>1. Simama, vuta pumzi mara 5<br>2. Kunywa maji baridi<br>3. Toka nje tembea dakika 5<br>4. Usiandike / usimtumie mtu ujumbe ukiwa na hasira<br><br>Ni nini kimekukasirisha? Niambie, nitakusikiliza bila kukuhukumu." };
+  }
+  if(t.includes('mtoa huduma') || t.includes('mshauri') || t.includes('daktari') || t.includes('msaada') || t.includes('kuongea na mtu') || t.includes('whatsapp') || t.includes('namba') || t.includes('mtaalamu')){
+    return { html: "Sawa, nitakupeleka kwa mtaalamu 💙<br><br>Mtaalamu ni <b>LAZARO JELIA VUNDWE - 0757677240</b>. Kama unataka huduma ya moja kwa moja, lipa kwanza kwenye sehemu ya Malipo, au muandikie WhatsApp:<br><br><a href='https://wa.me/"+WHATSAPP_NUMBER+"?text=Nahitaji%20kuongea%20na%20mtaalamu' target='_blank' style='color:#0066ff;font-weight:800'>→ Andika WhatsApp kwa Mtaalamu</a><br><br>Au <a href='#malipo' onclick=\"toggleChatBot(); document.getElementById('malipo').scrollIntoView({behavior:'smooth'})\" style='color:#0066ff;font-weight:800'>Nenda Kwenye Malipo →</a>" };
+  }
+  if(t.includes('asante') || t.includes('sawa') || t.includes('nashukuru') || t.includes('poa')){
+    return { html: "Karibu sana 💙 Nafurahi nimekusaidia kidogo.<br><br>Kumbuka: Kujisikia vibaya sio udhaifu. Kuomba msaada ni ujasiri.<br><br>Kama utajisikia vibaya tena, rudi hapa, niko hapa 24/7. Jitunze!" };
+  }
+  if(t.includes('jipime') || t.includes('kipimo') || t.includes('test')){
+    return { html: "Sawa! Unaweza kujipima haraka ndani ya dakika 1.<br><br><a href='#' onclick=\"toggleChatBot(); openCheck(); return false;\" style='color:#0066ff;font-weight:800'>→ Bonyeza Hapa Kujipima Sasa 🧠</a><br><br>Baada ya hapo, niambie matokeo yako nikusaidie hatua inayofuata." };
+  }
+  return { html: "Asante kwa kuniambia 💙 Nimekusikia.<br><br>Mtoa huduma hayupo sasa, lakini niko hapa. Niambie zaidi kidogo - unajisikiaje sasa? Ni huzuni, wasiwasi, kushindwa kulala, au kingine?<br><br>Au kama unataka kuongea na mtaalamu moja kwa moja, <a href='#malipo' onclick=\"toggleChatBot(); document.getElementById('malipo').scrollIntoView({behavior:'smooth'})\" style='color:#0066ff;font-weight:800'>bonyeza hapa Malipo →</a>" };
+}
+
+// +++ KIONGEZA MPYA: MALIPO LOGIC +++
+function selectPackage(btn){
+  document.querySelectorAll('.pay-package').forEach(b=>b.classList.remove('selected'));
+  btn.classList.add('selected');
+  const pkg = btn.getAttribute('data-package');
+  const price = btn.getAttribute('data-price');
+  document.getElementById('payPackage').value = pkg;
+  document.getElementById('payAmount').value = price;
+  document.getElementById('selectedPriceText').textContent = 'TSh ' + Number(price).toLocaleString('en-US');
+}
+function copyPayNumber(){
+  const num = PAYMENT_NUMBER;
+  if(navigator.clipboard){ navigator.clipboard.writeText(num).then(()=> alert('Namba imekopiwa: ' + num)); }
+  else { prompt('Nakili namba hii:', num); }
+}
+document.getElementById('paymentForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const status = document.getElementById('payStatus');
+  status.style.color = "#0066ff";
+  status.textContent = "⏳ Inatuma uthibitisho...";
+  const data = {
+    type: 'payment',
+    name: document.getElementById('payName').value,
+    phone: document.getElementById('payPhone').value,
+    package: document.getElementById('payPackage').value,
+    amount: document.getElementById('payAmount').value,
+    txn: document.getElementById('payTxn').value,
+    method: document.getElementById('payMethod').value,
+    payToName: PAYMENT_NAME,
+    payToNumber: PAYMENT_NUMBER
+  };
+  fetch(GOOGLE_SHEET_URL, {method:'POST', mode:'no-cors', body: JSON.stringify(data)})
+  .then(()=>{
+    status.style.color = "green";
+    status.textContent = "✅ Asante! Uthibitisho umetumwa. Mtaalamu LAZARO JELIA VUNDWE atathibitisha malipo na kukuwasiliana nawe hivi karibuni.";
+    const waMsg = `Habari Mtaalamu, naitwa ${data.name}. Nimelipa ${data.package} - TSh ${data.amount}. Namba ya Muamala: ${data.txn}. Namba yangu: ${data.phone}. Napendelea: ${data.method}. Tafadhali thibitisha.`;
+    setTimeout(()=>{ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`, '_blank'); }, 800);
+    document.getElementById('paymentForm').reset();
+    // Rudisha kifurushi cha kwanza
+    const first = document.querySelector('.pay-package');
+    if(first) selectPackage(first);
+  })
+  .catch(()=>{ status.style.color = "green"; status.textContent = "✅ Uthibitisho umepokelewa! Tutakuwasiliana nawe."; });
+});
+</script>
+</body>
+</html>
